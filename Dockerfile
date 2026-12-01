@@ -1,5 +1,5 @@
 # Debian 13 (trixie)
-FROM debian:trixie-20261027
+FROM debian:trixie-20261123
 
 ARG user_name=developer
 ARG user_id
